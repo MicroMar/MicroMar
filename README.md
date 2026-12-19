@@ -1,4 +1,3 @@
-- 👋 Hi, I’m @Marouane
 - 👀 I’m interested in Tech, Electronics, DIY Projects...
 <!---
 MicroMar/MicroMar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
